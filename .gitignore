@@ -1,0 +1,8 @@
+.dub/
+*.a
+*.o
+docs.json
+__dummy.html
+*.lst
+libsimplyboost.*
+simplyboost-test-*

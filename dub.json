@@ -1,0 +1,9 @@
+{
+  "name": "simplyboost",
+  "description": "Enterprise AI customer service agent & lead generation API client for SimplyBoost (Made & Hosted in Europe)",
+  "homepage": "https://simplyboost.io",
+  "authors": ["SimplyBoost (Crux Digits B.V.)"],
+  "copyright": "Copyright © 2026, Crux Digits B.V.",
+  "license": "MIT",
+  "targetType": "library"
+}
