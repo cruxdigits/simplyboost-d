@@ -1,3 +1,5 @@
+![SimplyBoost Logo](https://mataroa.blog/images/18360950.png)
+
 # simplyboost
 
 Official D HTTP client and webhook signature verification for **[SimplyBoost](https://simplyboost.io)**.
